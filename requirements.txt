@@ -1,0 +1,10 @@
+streamlit>=1.36.0
+numpy>=1.26.0
+opencv-python-headless>=4.9.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+nibabel>=5.2.0
+
+# Optional: required only for "Real model mode" with Keras .h5 weights
+# (TensorFlow typically supports Python 3.9–3.12 on Windows)
+# tensorflow>=2.15.0
